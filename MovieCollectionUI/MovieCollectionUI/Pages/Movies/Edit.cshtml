@@ -1,0 +1,57 @@
+﻿@page "{id:int}"
+@model MovieCollectionUI.Pages.Movies.EditModel
+@{
+}
+<h2>Edit Movie</h2>
+<h3 style="color:red">THIS IS THE REAL EDIT PAGE</h3>
+
+<form method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <input type="hidden" asp-for="Movie.MovieId" />
+
+    <div>
+        <label asp-for="Movie.Title"></label>
+        <input asp-for="Movie.Title" />
+        <span asp-validation-for="Movie.Title" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="Movie.ReleaseDate"></label>
+        <input asp-for="Movie.ReleaseDate" type="date" />
+        <span asp-validation-for="Movie.ReleaseDate" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="Movie.Rating"></label>
+        <input asp-for="Movie.Rating" />
+        <span asp-validation-for="Movie.Rating" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="Movie.FanRating"></label>
+        <input asp-for="Movie.FanRating" />
+        <span asp-validation-for="Movie.FanRating" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="Movie.Studio"></label>
+        <input asp-for="Movie.Studio" />
+        <span asp-validation-for="Movie.Studio" class="text-danger"></span>
+    </div>
+
+    <div>
+        <label asp-for="Movie.FranchiseName"></label>
+        <input asp-for="Movie.FranchiseName" />
+        <span asp-validation-for="Movie.FranchiseName" class="text-danger"></span>
+    </div>
+
+    <button type="submit">Save</button>
+</form>
+
+<br />
+
+<a asp-page="/Movies/Index">Back to List</a>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

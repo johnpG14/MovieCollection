@@ -1,0 +1,29 @@
+﻿@page
+@model MovieCollectionUI.Pages.Movies.DetailsModel
+@{
+}
+
+<h2>Movie Details</h2>
+
+<div>
+    <strong>Title:</strong> @Model.Movie.Title
+</div>
+<div>
+    <strong>Release Date:</strong> @Model.Movie.ReleaseDate.ToShortDateString()
+</div>
+<div>
+    <strong>Rating:</strong> @Model.Movie.Rating
+</div>
+<div>
+    <strong>Fan Rating:</strong> @Model.Movie.FanRating
+</div>
+<div>
+    <strong>Studio:</strong> @Model.Movie.Studio
+</div>
+<div>
+    <strong>Franchise:</strong> @Model.Movie.FranchiseName
+</div>
+
+<br />
+
+<a asp-page="/Movies/Index">Back to List</a>

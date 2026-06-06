@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "x41H+5kV7EU=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\johnp\\source\\repos\\MovieCollection\\MovieCollectionUI\\MovieCollectionUI\\MovieCollectionUI.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Users\\johnp\\source\\repos\\MovieCollection\\johnpG14\\MovieCollectionApi\\MovieCollectionApi\\MovieCollectionApi.csproj'. Check that the project reference is valid and that the project file exists.",
+      "projectPath": "C:\\Users\\johnp\\source\\repos\\MovieCollection\\MovieCollectionUI\\MovieCollectionUI\\MovieCollectionUI.csproj",
+      "filePath": "C:\\Users\\johnp\\source\\repos\\MovieCollection\\MovieCollectionUI\\MovieCollectionUI\\MovieCollectionUI.csproj",
+      "libraryId": "C:\\Users\\johnp\\source\\repos\\MovieCollection\\johnpG14\\MovieCollectionApi\\MovieCollectionApi\\MovieCollectionApi.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

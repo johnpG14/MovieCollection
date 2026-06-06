@@ -1,0 +1,21 @@
+﻿@page "{id:int}"
+@model MovieCollectionUI.Pages.Movies.DeleteModel
+
+<h2>Delete Movie</h2>
+
+<p>Are you sure you want to delete this movie?</p>
+
+<div>
+    <strong>Title:</strong> @Model.Movie.Title
+</div>
+<div>
+    <strong>Release Date:</strong> @Model.Movie.ReleaseDate.ToShortDateString()
+</div>
+<div>
+    <strong>Studio:</strong> @Model.Movie.Studio
+</div>
+
+<form method="post">
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-page="/Movies/Index" class="btn btn-secondary">Cancel</a>
+</form>
